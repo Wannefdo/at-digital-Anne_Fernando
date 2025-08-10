@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AT Digital</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP NAV -->
+<header class="topnav">
+  <div class="container nav-inner">
+    <a class="brand" href="#">
+      <img src="assets/logo.png" alt="AT Digital Logo">
+    </a>
+
+    <nav class="nav-links" id="mainNav">
+      <a href="#services">SERVICES</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#contact">CONTACT US</a>
+      <a href="#careers">CAREERS</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+  <!-- FULLSCREEN MENU (mobile overlay) -->
+  <div class="overlay-menu" id="overlayMenu" aria-hidden="true">
+    <button class="overlay-close" id="overlayClose" aria-label="Close menu">✕</button>
+    <div class="overlay-links">
+      
+      <a href="#services" class="overlay-link">SERVICES</a>
+      <a href="#about" class="overlay-link">ABOUT US</a>
+      <a href="#contact" class="overlay-link">CONTACT US</a>
+      <a href="#careers" class="overlay-link">CAREERS</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      
+        <img src="assets/Hero Image.png" alt="Workspace" class="hero-bg">
+      
+
+      <div class="hero-cta">
+        <p>We Crush Your Competitors,<br>Goals, And Sales Records - Without The B.S.</p>
+        <a class="btn orange" href="#contact">GET FREE CONSULTATION</a>
+      </div>
+    </section>
+
+    <!-- WEB & MOBILE APP DEVELOPMENT -->
+    <section id="services" class="section services">
+      <div class="container section-grid">
+        <div class="services-image">
+          <!-- placeholder illustration — the user can replace with a specific icon/image -->
+          <img src="assets/image 2.png" alt="web & app illustration" />
+        </div>
+
+        <div class="services-content">
+          <h2>Web & Mobile App Development</h2>
+          <p>
+            Your web and mobile Apps are pieces of the puzzle to grow your business. We use frameworks which tailor content and engagement methods to respond to different intents shown by your potential customers who interact with your business online.
+          </p>
+          <a class="btn orange" href="#contact">LEARN MORE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIGITAL STRATEGY -->
+    <section id="about" class="section strategy">
+      <div class="container section-grid reverse">
+        <div class="strategy-content">
+          <h2>Digital Strategy Consulting</h2>
+          <p>
+            Your digital strategy should complement the overall marketing strategy of the company. In online marketing, each component will never work in isolation and every business needs a different mix. We provide a clear concept and strategic overview to find the most efficient model for your business.
+          </p>
+          <a class="btn orange" href="#contact">LEARN MORE</a>
+        </div>
+
+        <div class="strategy-image">
+          <img src="assets/image 1.png" alt="strategy illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq">
+      <div class="container">
+        <h3 class="centered-title">Frequently asked questions</h3>
+
+        <div class="accordion">
+          <div class="acc-item">
+            <button class="acc-btn">
+              <span class="acc-title">Lorem ipsum dolor sit amet consectetur. Leo at sit eu libero?</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>
+                Lorem ipsum dolor sit amet consectetur. Faucibus commodo suscipit id ipsum. Elementum ultrices nulla faucibus odio est sed aliquam. Sapien massa morbi risus sagittis tortor integer.
+              </p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-btn">
+              <span class="acc-title">Lorem ipsum dolor sit amet consectetur. Tortor scelerisque integer?</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>
+                Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.
+              </p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-btn">
+              <span class="acc-title">Lorem ipsum dolor sit amet consectetur. Faucibus scelerisque nunc?</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-panel">
+              <p>
+                Vitae congue eu consequat ac felis placerat vestibulum lectus mauris ultrices. Cursus sit amet dictum sit amet justo donec enim diam porttitor lacus luctus accumsan tortor posuere.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.png" alt="AT Digital Logo">
+        <p class="muted">Your goal is our target. Not anything in between. We use online marketing platforms and tools to achieve single objective - your business results.</p>
+      </div>
+
+      <div class="foot-links">
+        <h3>Our Technologies</h3>
+        <ul>
+          <li>ReactJS</li>
+          <li>Gatsby</li>
+          <li>NextJS</li>
+          <li>NodeJS</li>
+        </ul>
+      </div>
+
+      <div class="foot-links">
+        <h3>Our Services</h3>
+        <ul>
+          <li>Social Media Marketing</li>
+          <li>Web & Mobile App Development</li>
+          <li>Data & Analytics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-box"></div>
+      <small>
+  <span class="link-text">Privacy Policy</span> 
+  <span class="separator">|</span> 
+  <span class="link-text">Terms & Conditions</span>
+</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
